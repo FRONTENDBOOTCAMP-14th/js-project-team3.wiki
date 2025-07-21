@@ -12,10 +12,26 @@
 | 한우창 | 💻 FE    | [@chan331](https://github.com/#id) | 사용자 정보, 검색바 컴포넌트
 ---
 ## 🗂️ 프로젝트 구조
-입력예정
+```markdown
+📦 project-root
+├── 📂 public
+│   ├── 📂 icon
+│   ├── 📂 images
+│   ├── ⭐ favicon.ico
+├── 📂 src
+│   ├── 📂 components  # 재사용 가능한 UI 컴포넌트
+├── ├── 📜 main.js
+├── ├── 📜 style.css
+├── 📜 .env  # API_KEY 값 저장
+├── 📜 .gitignore
+├── 📜 index.html
+├── 📜 package-lock.json
+├── 📜 package.json
+├── 📜 README.md
+```
 ---
 ## 🕐 타임라인
-입력예정
+[백로그 바로가기](https://github.com/orgs/FRONTENDBOOTCAMP-14th/projects/26)
 ---
 
 ## ☀️ 데일리 스크럼
@@ -27,23 +43,37 @@
 
 - ✅ 아이디어 도출을 통한 주제 선정
 - ✅ 작업 파트를 명확하게 분배하여 각자 맡을 페이지 정의
+- ✅ 넥슨 Open Api를 활용한 FPS게임인 서든어택의 전적 조회 웹사이트 **GGATTACK** 제작
+  
 
+- **👨‍🎨 박민성**  
+  - 랭킹, 라이브 컴포넌트 마크업 및 스타일링
+  - API를 활용한 조회 기능 추가
+  - 반응형 고려한 구조 설계
 
+- **👨‍🎨 심현보**  
+  - 헤더, 풋터, 팀원소개, 전적통계 컴포넌트 마크업 및 스타일링
+  - API를 활용한 조회 기능 추가
+  - 반응형 고려한 구조 설계
+
+- **👩‍💻 윤정화**  
+  - 상세전적 컴포넌트 마크업 및 스타일링 
+  - API를 활용한 조회 기능 추가
+  - 반응형 고려한 구조 설계
+
+- **👨‍🎨 한우창** 
+  - 사용자 정보, 검색바 컴포넌트 마크업 및 스타일링  
+  - API를 활용한 조회 기능 추가
+  - 반응형 고려한 구조 설계
 </details>
 
 <details>
-<summary>🗓️ 2025.07.21 (Day 2) - 예정</summary>
+<summary>🗓️ 2025.07.21 (Day 2) - Wiki 문서작업 (컨벤션 정의 및 브랜치 전략) 및 회의</summary>
 
-- **👨‍🎨 박민성**  
-  
-
-- **👨‍🎨 심현보**  
- 
-
-- **👩‍💻 윤정화**  
-  
-
-- **👨‍🎨 한우창**  
+- ✅ [컨벤션 정의](https://github.com/FRONTENDBOOTCAMP-14th/js-project-team3/wiki/Project-Rule)
+- ✅ 브랜치 전략
+- ✅ 깃허브 프로젝트 초기 설정
+- ✅ 공통 style.css 설정
   
 
 </details>
