@@ -1,5 +1,5 @@
 # 🪖 Vanilla Project: 팀 "3보급창고"
-> "내용이 들어갑니다."
+> "간략한 팀 소개"
 ---
 
 ## 👥 프로젝트 구성원
@@ -8,8 +8,8 @@
 |--------|---------|-----------|-----------|
 | 박민성 | 🛠️ PL, FE | [@PMS990126](https://github.com/PMS990126) | 랭킹, 라이브 컴포넌트
 | 심현보 | 🧭 PM, FE | [@simhyenbo](https://github.com/simhyenbo)  | 헤더, 풋터, 전적통계 컴포넌트
-| 윤정화 | 🎨 FE    | [@#id](https://github.com/gomteang2)  | 상세전적 컴포넌트
-| 한우창 | 💻 FE    | [@#id](https://github.com/#id) | 사용자 정보, 검색바 컴포넌트
+| 윤정화 | 🎨 FE    | [@gomteang2](https://github.com/gomteang2)  | 상세전적 컴포넌트
+| 한우창 | 💻 FE    | [@chan331](https://github.com/#id) | 사용자 정보, 검색바 컴포넌트
 ---
 ## 🗂️ 프로젝트 구조
 입력예정
