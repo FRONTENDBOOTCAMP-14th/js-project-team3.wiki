@@ -9,8 +9,11 @@
 - `id` → **camelCase**  
   예: `userCard`, `scrollTarget`
 
-- `class` → **kebab-case**  
-  예: `main-banner`, `card-item`
+-  `class` → **kebab-case + BEM 방식**   
+  예: `user-card → block`  
+`user-card__image → block의 하위 element`  
+`user-card--active → block의 상태 modifier`
+
 
 - **파일명, 폴더명, 이미지명** → kebab-case  
   예: `user-profile.js`, `img-folder/`
