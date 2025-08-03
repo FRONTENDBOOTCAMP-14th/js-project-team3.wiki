@@ -13,21 +13,50 @@
 ---
 ## 🗂️ 프로젝트 구조
 ```markdown
-📦 project-root
-├── 📂 public
-│   ├── 📂 icon
-│   ├── 📂 images
-│   ├── ⭐ favicon.ico
-├── 📂 src
-│   ├── 📂 components  # 재사용 가능한 UI 컴포넌트
-├── ├── 📜 main.js
-├── ├── 📜 style.css
-├── 📜 .env  # API_KEY 값 저장
-├── 📜 .gitignore
-├── 📜 index.html
-├── 📜 package-lock.json
-├── 📜 package.json
-├── 📜 README.md
+js-project-team-3
+├── .github
+├── .netlify
+├── dist
+├── netlify
+│   └── functions
+│       └── api-proxy.js
+├── node_modules
+├── public
+│   ├── icon
+│   └── images
+├── src
+│   ├── components
+│   │   ├── convention
+│   │   ├── footer
+│   │   ├── header
+│   │   ├── home
+│   │   ├── live
+│   │   ├── main-button
+│   │   ├── main-visual
+│   │   ├── news
+│   │   ├── other-info
+│   │   ├── record
+│   │   ├── score
+│   │   ├── score-detail
+│   │   ├── score-info
+│   │   ├── searchbar
+│   │   ├── team-introduction
+│   │   ├── total-statistics
+│   │   └── user-info
+│   ├── data
+│   ├── service
+│   ├── services
+│   ├── utils
+│   ├── main.js
+│   └── style.css
+├── .gitignore
+├── .prettierrc.json
+├── eslint.config.js
+├── index.html
+├── netlify.toml
+├── package-lock.json
+├── package.json
+└── vite.config.js
 ```
 ---
 ## 🕐 타임라인
