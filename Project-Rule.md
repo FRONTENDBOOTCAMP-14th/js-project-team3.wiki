@@ -81,7 +81,7 @@ GitHub Flow branch 전략 사용
 - `feature/기능명`  
   → 단위 작업 브랜치  
   예: `feature/signup-form` - 기능추가 브랜치  
-`bugfix/signup-form` - 버그 수정 브랜치  
+`fix/signup-form` - 버그 수정 브랜치  
 `refactor/signup-form` - 리팩토리 작업 브랜치  
 `docs/signup-form` - 문서작업 브랜치  
 `chore/signup-form` - 개발 환경 설정 변경 브랜치
@@ -93,4 +93,4 @@ GitHub Flow branch 전략 사용
 - **접근성**: 시맨틱 태그 + WAI-ARIA 속성 적극 사용
 - **주석 작성**: 복잡하거나 비직관적인 로직에는 주석 필수
 - **파일 구조**: 기능 단위로 폴더 구조를 설계해 유지보수성 확보
-- **코드 리뷰**: 모든 PR은 최소 3명 이상의 리뷰 후 머지
+- **코드 리뷰**: 모든 PR은 최소 1명 이상의 리뷰 후 머지
